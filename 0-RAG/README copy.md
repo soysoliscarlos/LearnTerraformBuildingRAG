@@ -7,3 +7,8 @@ Este escenario configura los cimientos de Terraform para el despliegue de la sol
 - Proveedor `azurerm`: https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs
 - Proveedor `azapi`: https://registry.terraform.io/providers/Azure/azapi/latest/docs
 - Proveedor `random`: https://registry.terraform.io/providers/hashicorp/random/latest/docs
+
+## Prerrequisitos
+
+- Instala Terraform: https://developer.hashicorp.com/terraform/install
+- Instala Azure CLI: https://learn.microsoft.com/cli/azure/install-azure-cli
