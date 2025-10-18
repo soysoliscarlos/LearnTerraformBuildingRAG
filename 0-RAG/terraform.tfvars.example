@@ -1,0 +1,6 @@
+##### 0 - Variables - Configuración general de Azure #####
+# Copia este archivo a "terraform.tfvars" y reemplaza los valores con tus datos reales.
+# Se ha reemplazado cualquier valor sensible por placeholders.
+
+# ID de suscripción de Azure (ej.: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)
+subscription_id = "<YOUR_AZURE_SUBSCRIPTION_ID>"

@@ -1,0 +1,10 @@
+*.code-workspace
+.terraform
+*.hcl
+*.tfstate
+*.tfstate.backup
+*.info
+*.tfvars
+*.tfvars.json
+*.log
+aztfexport/*
